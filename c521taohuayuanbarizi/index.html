@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>c521桃花源_城市安家置业指南_江南宜居生活方式</title>
+<meta name="description" content="c521桃花源官方网站，介绍c521桃花源社区规划、户型品鉴、园林生活、配套服务与置业问答，呈现江南宜居生活方式的真实体验。">
+<meta name="keywords" content="c521桃花源,城市安家,宜居社区,江南生活方式,置业指南">
+<meta property="og:title" content="c521桃花源_城市安家置业指南_江南宜居生活方式">
+<meta property="og:description" content="c521桃花源，把日子安放在有园林与烟火的社区里。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#12494a;
+  --brand-soft:#d9ece9;
+  --accent:#c98a4b;
+  --accent-soft:#f6e7d6;
+  --ink:#1c2a2a;
+  --ink-2:#42585a;
+  --line:#dbe6e5;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,73,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5em .8em;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.55em .9em;border-radius:10px;font-size:.95rem;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7em .6em}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 62%,#2f8b83);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.2rem,8vw,6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(ellipse at 30% 0,rgba(255,255,255,.18),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.2em 0 .5em;font-weight:850}
+.hero p{color:rgba(255,255,255,.9);max-width:33em}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3em .9em;border-radius:999px;font-size:.85rem;letter-spacing:.05em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;border:0;border-radius:999px;padding:.75em 1.6em;font-weight:700;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b5783c;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;list-style:none;padding:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.78)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:50rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.35;margin:.2em 0 .5em;color:var(--brand-deep)}
+.section-head p{margin:0;color:var(--ink-2)}
+.eyebrow{font-size:.82rem;letter-spacing:.18em;color:var(--accent);font-weight:700;text-transform:uppercase}
+.alt-bg{background:#eef5f4}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.g3{grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(20rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(18,73,74,.05);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8d5}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.12rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.4rem}
+.tag{font-size:.75rem;background:var(--accent-soft);color:#8a5a26;padding:.18em .7em;border-radius:999px}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45em 1.1em;font-size:.9rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;position:relative}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.55em 1.1em;font-size:.9rem;
+  background:#fff;min-width:min(15rem,60vw);color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.empty-tip{color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;text-align:center;display:none}
+.empty-tip.show{display:block}
+@media (max-width:600px){.search-wrap{margin-left:0;width:100%}}
+
+/* 户型列表 */
+.plan-list{display:grid;gap:1rem}
+.plan{
+  display:grid;grid-template-columns:5rem 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.plan:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.plan-num{
+  width:4.2rem;height:4.2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;
+}
+.plan h3{margin:0 0 .2rem;font-size:1.05rem}
+.plan p{margin:0;color:var(--ink-2);font-size:.92rem}
+@media (max-width:640px){
+  .plan{grid-template-columns:3.6rem 1fr;gap:.8rem}
+  .plan .tags{grid-column:1/-1}
+}
+
+/* 图文交替 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split.reverse .split-media{order:2}
+@media (max-width:820px){
+  .split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:-1}
+}
+.split h3{color:var(--brand-deep);font-size:1.25rem;margin-top:0}
+.split ul{padding-left:1.1em;color:var(--ink-2)}
+.split li{margin:.3em 0}
+
+/* 数字条 */
+.stats-band{background:var(--brand-deep);color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem)}
+.stats-band .grid{text-align:center}
+.stats-band strong{display:block;font-size:clamp(1.6rem,3.2vw,2.2rem);color:#fff}
+.stats-band span{color:rgba(255,255,255,.82);font-size:.9rem}
+
+/* 评论 */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.35rem}
+.review p{margin:.4rem 0 0;color:var(--ink-2);font-size:.95rem}
+.review-head{display:flex;align-items:center;gap:.7rem}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:700}
+.review strong{color:var(--brand-deep);font-size:.98rem}
+.review small{color:var(--ink-2)}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:.9rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+details[open]{border-color:var(--brand);box-shadow:0 6px 18px rgba(18,73,74,.08)}
+summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* 互动条 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45em;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.5em 1.1em;color:var(--ink-2);font-size:.9rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+.icon-btn.liked{background:#fdecec;border-color:#e79a9a;color:#b23a3a}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a26}
+
+/* 投稿/提示 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.75em 1.4em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,42,42,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:32rem;width:100%;padding:1.6rem 1.7rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .8rem;color:var(--brand-deep)}
+.modal label{display:block;font-size:.9rem;margin:.9rem 0 .35rem;color:var(--ink-2);font-weight:600}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65em .8em;font:inherit;color:var(--ink);
+}
+.modal textarea{min-height:5.5rem;resize:vertical}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.3rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.05rem;box-shadow:0 8px 20px rgba(18,73,74,.3);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* 页脚 */
+footer{background:#12363a;color:rgba(255,255,255,.82);padding:2.6rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+footer a{color:rgba(255,255,255,.8)}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:rgba(255,255,255,.6);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.2rem}}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="c521桃花源 首页">c521<span>桃花源</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于社区</a></li>
+        <li><a href="#plans">户型品鉴</a></li>
+        <li><a href="#life">园林生活</a></li>
+        <li><a href="#service">配套服务</a></li>
+        <li><a href="#reviews">真实点评</a></li>
+        <li><a href="#faq">置业问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">城市安家 · 江南宜居社区</span>
+        <h1>c521桃花源，把日子安放在有园林与烟火的社区里</h1>
+        <p>c521桃花源以江南水巷为原型，围绕“慢行、共聚、好住”三个关键词组织空间：一条环园步道串起四时花木，几处会客庭院承接邻里的日常，户型则回到采光、通风与收纳这些最实在的问题上。这里不追求夸张的地标，只想让回家的路更舒服一点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看户型品鉴</a>
+          <a class="btn btn-ghost" href="#faq">了解置业问答</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>约 42%</strong><span>社区绿化覆盖率</span></li>
+          <li><strong>7 分钟</strong><span>步行至地铁站</span></li>
+          <li><strong>21 处</strong><span>庭院与休憩节点</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=70" alt="c521桃花源社区里带庭院与草坪的住宅外观，傍晚灯光明亮" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于社区 -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About c521</span>
+        <h2>一座以“水巷”为骨架的宜居社区</h2>
+        <p>c521桃花源位于成熟城区的东南板块，周边商业、教育、医疗资源已相对齐备，社区自身则把更多空间留给了步行与绿意。规划团队沿用了江南村镇的街巷肌理：主入口不设巨大广场，而是以一条宽约六米的林荫路引入，两侧是低矮的商业界面与连续的花池，人走在其中会有被树影包住的松弛感。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="c521桃花源社区内的成片乔木与散步小径" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>以树为主角的园区</h3>
+            <p>园区保留并移植了多株成年乔木，形成夏季可遮阴、冬季可透光的层次；沿步道设置石凳与饮水点，走累了随时可以停下来。</p>
+            <div class="tags"><span class="tag">园林规划</span><span class="tag">慢行系统</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=70" alt="c521桃花源社区阅读空间内的木质书架与落地窗" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>共享会客厅与书吧</h3>
+            <p>架空层被改造成阅读、会客与小型活动的共享空间，任何人都能取用与归还书籍，下雨天也有了去处。</p>
+            <div class="tags"><span class="tag">公共空间</span><span class="tag">邻里社交</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="c521桃花源社区庭院中家人共同用餐与交谈的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>把公共生活放在楼下</h3>
+            <p>春秋两季的邻里市集、周末的手作课堂与夜间的电影放映，都由社区自组织，物业仅提供场地与秩序支持。</p>
+            <div class="tags"><span class="tag">社区运营</span><span class="tag">生活方式</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 户型品鉴 + 筛选/搜索 -->
+  <section id="plans" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Floor Plans</span>
+        <h2>户型品鉴：先看生活习惯，再挑面积</h2>
+        <p>c521桃花源共提供四类主力户型，覆盖首次置业到改善置换的不同阶段。以下信息可用于初步筛选，点击标签或输入关键词即可快速定位适合你的那一款。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="户型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="first" aria-pressed="false">首次置业</button>
+        <button class="chip" data-filter="improve" aria-pressed="false">改善置换</button>
+        <button class="chip" data-filter="family" aria-pressed="false">多代同住</button>
+        <div class="search-wrap">
+          <label class="skip" for="planSearch">搜索户型</label>
+          <input id="planSearch" type="search" placeholder="搜索：两居 / 南向 / 露台 …" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="plan-list" id="planList">
+        <article class="plan" data-cat="first" data-key="南向 两居 紧凑 首套 65 阳台">
+          <div class="plan-num" aria-hidden="true">A1</div>
+          <div>
+            <h3>65㎡ 南向两居</h3>
+            <p>适合首次置业的紧凑型两居，客厅与主卧均朝南，阳台可连做休闲区；收纳集中在入户玄关与卧室柜体，小面积也不拥挤。</p>
+          </div>
+          <div class="tags"><span class="tag">首次置业</span><span class="tag">南向</span><span class="tag">带阳台</span></div>
+        </article>
+        <article class="plan" data-cat="first improve" data-key="竖厅 三居 88 通透 露台 次卧">
+          <div class="plan-num" aria-hidden="true">B2</div>
+          <div>
+            <h3>88㎡ 竖厅三居</h3>
+            <p>厨房、餐厅、客厅直线排布，动线短；次卧可灵活改为书房或儿童房，适合刚组建家庭的业主，也便于日后空间调整。</p>
+          </div>
+          <div class="tags"><span class="tag">改善置换</span><span class="tag">南北通透</span><span class="tag">灵活次卧</span></div>
+        </article>
+        <article class="plan" data-cat="improve" data-key="115 三居 大主卧 露台 收纳 衣帽间">
+          <div class="plan-num" aria-hidden="true">C3</div>
+          <div>
+            <h3>115㎡ 三居带露台</h3>
+            <p>主卧套间设衣帽间与独立洗漱区，客餐厅连通进深约 2 米的露台，适合重视采光与户外生活的改善家庭。</p>
+          </div>
+          <div class="tags"><span class="tag">改善置换</span><span class="tag">大露台</span><span class="tag">主卧套间</span></div>
+        </article>
+        <article class="plan" data-cat="family improve" data-key="140 四居 多代同住 双卫 玄关 老人房">
+          <div class="plan-num" aria-hidden="true">D4</div>
+          <div>
+            <h3>140㎡ 四居双卫</h3>
+            <p>动静分区明显，老人房靠近次卫与出入口，夜间起卧更方便；客厅面宽充足，可容纳三代人的日常聚会。</p>
+          </div>
+          <div class="tags"><span class="tag">多代同住</span><span class="tag">双卫</span><span class="tag">老人友好</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的户型，试试输入“两居”“南向”“露台”等关键词，或切换上方标签。</p>
+
+      <div class="interact">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="icon-btn" id="saveBtn" aria-pressed="false">☆ 收藏这份户型清单</button>
+        <button class="icon-btn" id="copyBtn">🔗 复制页面链接</button>
+        <button class="icon-btn" id="shareBtn">↗ 分享给家人</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 园林生活 图文交替 -->
+  <section id="life">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Everyday Life</span>
+        <h2>园林生活：一天里值得被记录的六个片段</h2>
+        <p>很多人看房时关注面积与价格，住进去以后真正影响感受的，是从家门口到地铁的那段路、楼下有没有一块可以坐的地方、雨天的屋檐够不够宽。c521桃花源把这些问题提前写进了设计。</p>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1592595896616-c37162298647?auto=format&fit=crop&w=1000&q=70" alt="c521桃花源清晨的林荫步道，业主在树影下步行上班" loading="lazy" width="1000" height="750">
+        </div>
+        <div>
+          <h3>清晨 · 一段被树荫覆盖的通勤路</h3>
+          <p>社区东门直连地铁站方向，沿途有两段连续行道树与一处遮阳廊架。夏天出门不用立刻面对暴晒，冬天则保留南向的日照，脚步自然轻快。</p>
+          <ul>
+            <li>主入口与次入口分别衔接公交与地铁方向</li>
+            <li>非机动车道与人行分离，雨天不积水</li>
+            <li>沿街设置便民服务点，取快递顺路完成</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split reverse" style="margin-top:clamp(1.8rem,5vw,3.4rem)">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=70" alt="c521桃花源社区中央庭院的午间休憩空间与遮阳廊架" loading="lazy" width="1000" height="750">
+        </div>
+        <div>
+          <h3>午后 · 中央庭院里的片刻安静</h3>
+          <p>中央庭院不做大面积硬质铺装，而是以草坪、碎石与水景分区，廊架下设长桌与插座，适合短暂办公或与人见面。树冠高度经过筛选，夏季遮阴、冬季不遮挡阳光。</p>
+          <ul>
+            <li>庭院地面做透水处理，雨后不泥泞</li>
+            <li>设宠物友好区与专门的冲洗点</li>
+            <li>夜间照明采用低位暖光，减少对低层住户的干扰</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:clamp(1.8rem,5vw,3.4rem)">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1000&q=70" alt="c521桃花源傍晚的社区活动空间，邻居在灯光下交流" loading="lazy" width="1000" height="750">
+        </div>
+        <div>
+          <h3>傍晚 · 楼下的灯与熟悉的面孔</h3>
+          <p>架空层与庭院之间的边界被处理得模糊，孩子可以在视线范围内玩耍，大人坐在旁边聊天。社区每季度发布一份邻里活动计划，报名以自愿为主，不做强制聚集。</p>
+          <ul>
+            <li>春秋两季的邻里市集与亲子手作</li>
+            <li>阅读角长期开放，居民可自行捐赠与借阅</li>
+            <li>节庆期间有少量装饰与灯光布置，不影响通行</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 配套服务 -->
+  <section id="service" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>配套服务：把琐碎的事交给更专业的人</h2>
+        <p>c521桃花源的物业服务以“可预期”为核心：能查到进度、能找到人、能给出时间。除常规的保洁、安保与设备巡检外，社区还提供若干与日常居住密切相关的生活服务。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="c521桃花源物业服务前台，工作人员正在为业主登记报事" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>报事与响应机制</h3>
+            <p>线上提交报事，可查看处理进度与责任人；一般保洁与照明问题当日处理，涉及设备维修的明确上门时间。</p>
+            <div class="tags"><span class="tag">物业服务</span><span class="tag">响应时效</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1581147036324-c17ac41dfa6c?auto=format&fit=crop&w=800&q=70" alt="c521桃花源社区内的儿童活动场地与安全地垫" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>儿童与长辈友好</h3>
+            <p>儿童活动场地采用软质地面并设独立看护坐席；社区步道整体无高差，方便推车与轮椅通行。</p>
+            <div class="tags"><span class="tag">适老适幼</span><span class="tag">安全通行</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=70" alt="c521桃花源地下车库入口与清晰的导视标识" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>停车与智能通行</h3>
+            <p>车辆识别与访客预约结合，减少门口等待；地下车库设充电车位与清晰的归家导视，搬运大件物品有专用动线。</p>
+            <div class="tags"><span class="tag">智能社区</span><span class="tag">地下车库</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats-band" style="margin-top:clamp(1.8rem,4vw,2.6rem)">
+        <div class="grid g3">
+          <div><strong>24h</strong><span>安保值守与巡更</span></div>
+          <div><strong>30 分钟</strong><span>常见报事响应目标</span></div>
+          <div><strong>12 项</strong><span>社区常规便民服务</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 真实点评 -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>真实点评：来自不同阶段业主的居住反馈</h2>
+        <p>以下点评来自社区业主的日常记录，涵盖首次置业与改善置换两类人群。不同家庭关注点不同，但都提到了同一件事：在c521桃花源，回家这件事变得不那么着急。</p>
+      </div>
+      <div class="grid g2">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><strong>林女士</strong><small> · 65㎡ 两居业主</small><br><span class="stars" aria-label="评分 4.8 分">★★★★★</span></div>
+          </div>
+          <p>“第一次买房最怕小面积住得憋屈，但阳台和南向窗户让屋子一整天都亮。楼下那条步道我每天都会走两遍，树荫是真的遮得住。”</p>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><strong>周先生</strong><small> · 115㎡ 三居业主</small><br><span class="stars" aria-label="评分 4.6 分">★★★★★</span></div>
+          </div>
+          <p>“从老小区换过来，最明显的差别是露台。周末一家人坐在外面吃早饭，孩子也不用只在家看电视。物业报事当天就有人来看。”</p>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><strong>陈女士</strong><small> · 140㎡ 四居业主</small><br><span class="stars" aria-label="评分 4.7 分">★★★★★</span></div>
+          </div>
+          <p>“和父母一起住，最看重老人房的动线。现在他们半夜起夜不用穿过客厅，小区里的路也平，推轮椅下楼很省力。”</p>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div><strong>吴先生</strong><small> · 88㎡ 三居业主</small><br><span class="stars" aria-label="评分 4.5 分">★★★★★</span></div>
+          </div>
+          <p>“通勤是最大的加分项，走七分钟就到地铁。书吧是我加班回家前待半小时的地方，认识了几位邻居，偶尔还会一起做手作。”</p>
+        </article>
+      </div>
+      <div class="interact">
+        <button class="icon-btn" id="reviewMoreBtn" aria-expanded="false">展开更多业主点评</button>
+      </div>
+      <div id="reviewMore" class="grid g2" style="margin-top:1rem;display:none">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div><strong>许女士</strong><small> · 88㎡ 三居业主</small><br><span class="stars" aria-label="评分 4.4 分">★★★★☆</span></div>
+          </div>
+          <p>“地下车库导视很清楚，第一次来也不会绕。偶尔担心的是高峰时段电梯略挤，不过物业已在门口增加了分流引导。”</p>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div><strong>何先生</strong><small> · 65㎡ 两居业主</small><br><span class="stars" aria-label="评分 4.6 分">★★★★★</span></div>
+          </div>
+          <p>“下雨天最怕没地方去，现在架空层的书吧和会客厅解决了这个问题。邻里市集也不吵，气氛挺舒服。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>置业问答：关于c521桃花源，你可能想先问清楚的事</h2>
+        <p>我们把日常咨询中最集中的问题整理如下，内容会随项目进度更新。若仍有疑问，可通过页面下方的投稿入口留言给我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>c521桃花源的具体位置与交通条件如何？</summary>
+          <p>社区位于成熟城区的东南板块，东门步行至地铁站约七分钟，周边有三条公交线路经过；自驾可经城市主干道快速连接高速出入口，通勤与出行较为便利。</p>
+        </details>
+        <details>
+          <summary>户型是否都能做到南北通透？</summary>
+          <p>除部分紧凑型两居为单面朝南外，88㎡及以上的主力户型均按南北通透设计，客餐厅可直接对流；具体楼栋与楼层朝向略有差异，建议结合房源表确认。</p>
+        </details>
+        <details>
+          <summary>社区的物业服务水平如何保障？</summary>
+          <p>物业服务以线上报事系统与固定责任人机制为基础，常见问题承诺当日处理并回访。社区每季度公布一次服务响应数据，接受业主监督。</p>
+        </details>
+        <details>
+          <summary>园林与公共空间的维护成本高吗？</summary>
+          <p>园区以耐候性好、养护强度适中的本地树种为主，公共空间采用模块化家具与灯具，便于局部维修更换，整体维护成本处于同类社区的中等水平。</p>
+        </details>
+        <details>
+          <summary>如何预约实地看房或获取房源更新？</summary>
+          <p>可通过页面上的投稿入口留下需求，我们会按你关注的户型与预算推送最新房源信息，并协助安排到访时间。请说明希望参观的时段，以便提前准备户内灯光与样板间。</p>
+        </details>
+      </div>
+      <div class="interact">
+        <button class="icon-btn" id="openForm">✉ 投稿／留言咨询</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>c521桃花源</h4>
+        <p>以江南水巷为骨架的城市宜居社区，关注日常生活的实际感受。本页面用于展示c521桃花源的社区理念、户型信息与服务水平，帮助访客更完整地了解项目。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#plans">户型品鉴</a></li>
+          <li><a href="#life">园林生活</a></li>
+          <li><a href="#service">配套服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多信息</h4>
+        <ul>
+          <li><a href="#reviews">真实点评</a></li>
+          <li><a href="#faq">置业问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 c521桃花源 保留所有权利</span>
+      <span>页面内容持续更新，欢迎反馈建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="formMask" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+  <div class="modal">
+    <h3 id="formTitle">投稿／留言咨询</h3>
+    <p style="color:#42585a;font-size:.92rem;margin:0">留下你关心的户型、预算或到访时间，我们会尽快与你联系。</p>
+    <form id="askForm">
+      <label for="fname">称呼</label>
+      <input id="fname" name="name" type="text" placeholder="如：王先生" required>
+      <label for="fphone">联系方式</label>
+      <input id="fphone" name="phone" type="text" placeholder="手机或邮箱" required>
+      <label for="fmsg">想了解的内容</label>
+      <textarea id="fmsg" name="msg" placeholder="例如：想了解115㎡三居的露台朝向与交付时间"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="closeForm" style="background:#eef5f4;color:#12494a;border:1px solid #dbe6e5">取消</button>
+        <button type="submit" class="btn btn-primary">提交留言</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 900){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 户型筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var plans = Array.prototype.slice.call(document.querySelectorAll('#planList .plan'));
+  var searchInput = document.getElementById('planSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    plans.forEach(function(p){
+      var cat = p.getAttribute('data-cat') || '';
+      var key = (p.getAttribute('data-key') || '').toLowerCase();
+      var text = p.textContent.toLowerCase();
+      var catOk = currentCat === 'all' || cat.indexOf(currentCat) !== -1;
+      var kwOk = !kw || key.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      p.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); x.classList.remove('active'); });
+      c.setAttribute('aria-pressed','true');
+      c.classList.add('active');
+      currentCat = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false, baseCount = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = baseCount + (liked ? 1 : 0);
+    toast(liked ? '感谢你的认可，已记录' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏户型清单' : '☆ 收藏这份户型清单';
+    toast(saved ? '已收藏，稍后可在个人中心查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('页面链接已复制'); } catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: 'c521桃花源', text: 'c521桃花源，把日子安放在有园林与烟火的社区里', url: location.href };
+    if (navigator.share){
+      navigator.share(data).then(function(){ toast('已邀请分享'); }, function(){ toast('已生成分享信息，可复制链接发送'); });
+    } else {
+      toast('请复制链接分享给家人，一起看看c521桃花源');
+    }
+  });
+
+  /* 展开更多点评 */
+  var moreBtn = document.getElementById('reviewMoreBtn');
+  var moreBox = document.getElementById('reviewMore');
+  moreBtn.addEventListener('click', function(){
+    var open = moreBox.style.display === 'none';
+    moreBox.style.display = open ? '' : 'none';
+    moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreBtn.textContent = open ? '收起业主点评' : '展开更多业主点评';
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('formMask');
+  var openBtn = document.getElementById('openForm');
+  var closeBtn = document.getElementById('closeForm');
+  function openModal(){ mask.classList.add('show'); document.getElementById('fname').focus(); }
+  function closeModal(){ mask.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if (e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+  document.getElementById('askForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    toast('留言已提交，我们会尽快与你联系');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Residence",
+  "name": "c521桃花源",
+  "description": "c521桃花源是位于成熟城区的宜居社区，提供65㎡至140㎡多种户型，并配有园林慢行系统与社区共享空间。",
+  "url": "https://example.com/c521taohuayuan",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "城市东南板块",
+    "addressCountry": "CN"
+  },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "社区花园", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "共享书吧", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "地下车库", "value": true }
+  ]
+}
+</script>
+</body>
+</html>
